@@ -1,0 +1,6 @@
+{
+  "name": "DEAD MILE",
+  "description": "Post-apocalyptic 3D zombie survival prototype featuring vehicular combat, on-foot gun & melee combat, fuel station exploration, and survivor/truck customisation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
